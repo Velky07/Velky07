@@ -48,8 +48,8 @@
 <br/>
 <div align="center">
 <br/>
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{Velky07}/count.svg" /></p>
-<p align="centre"><b>Visitors Count🧮</b></p>
+<p align="center"><img align="center" src="https://komarev.com/ghpvc/?username=Velky07&color=blueviolet" alt="Velky07" /></p>
+<p align="center"><b>Visitors Count🧮</b></p>
 <br>
 </div>
 <div align="center">

@@ -43,7 +43,7 @@
 <br/><br/>
 <h2 align="center"> Trophies 🏆 </h2>
   <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Velky07&theme=dracula&row=2&column=3&margin-w=15&margin-h=15" alt="Velky07 Trophies"/>
+  <img src="https://github-profile-trophy-eosin-tau.vercel.app/?username=Velky07&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" />
 </p>
 <br/>
 <div align="center">
